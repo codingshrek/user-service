@@ -1,4 +1,4 @@
-package com.paddock.user;
+package com.paddok.user.bootstrap;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
